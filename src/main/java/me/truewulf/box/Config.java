@@ -129,7 +129,6 @@ public class Config {
         if ((shieldColor & 0xFFFFFF) == 0xFF9B00 || (shieldColor & 0xFFFFFF) == 0x9B30FF) {
             shieldColor = 0xFFFFCF40;
         }
-        lineLookDir = false;
     }
 
     private void normalizeColors() {

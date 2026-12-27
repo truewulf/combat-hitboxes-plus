@@ -47,3 +47,7 @@ Fixed:
 - Arrow hitboxes are visible again
 - Old configs from 1.0.3 are migrated automatically, including colors saved without alpha (which rendered as invisible)
 - The old orange shield default now migrates to purple
+# 1.3.0
+
+- Added support for Minecraft 26.4 and 26.4.1.
+- Fixed the look direction line setting resetting after restarting the game.
