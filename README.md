@@ -2,40 +2,29 @@
 
 # Combat Hitboxes+
 
-**Everything missing from the original Combat Hitboxes for PvP.**
+**Everything missing from the original Combat Hitboxes for PvP**
 
 A client-side Fabric mod: shield color, honest hit colors, projectile tracking
-with owner colors and a weapon filter — on top of the classic hitbox colors.
+with owner colors and a weapon filter on top of the classic hitbox colors.
 
-[GitHub](https://github.com/TrueWulf/combat-hitboxes-plus) · [Issues](https://github.com/TrueWulf/combat-hitboxes-plus/issues) · [Modrinth](https://modrinth.com/mod/combat-hitboxes-plus)
+[Modrinth](https://modrinth.com/user/truewolf) [LiberaPay](https://liberapay.com/truewulf)
 
 </div>
 
-## What this adds over the original Combat Hitboxes
+## Main Features:
 
-- **Shield color** — a blocking player keeps a fully visible light-orange hitbox, it never disappears
-- **Hit colors** — red when you can hit, white when you can't
-- **Projectiles** — pearls colored by owner (blue yours, red enemy), every other projectile gets a plain hitbox
-- **Weapon filter** — hitboxes only show while you hold a weapon or item you picked: swords, axes, mace, trident, spear, bow, golden apple, totem and more
-- **Out of range** — hitboxes dim when the entity is out of attack range
-- **Everything gets a hitbox** — boats, minecarts, items, every entity, like vanilla F3+B but colored
-- **More control** — line width with distance switch, outlines, every color configurable
-- **19 Minecraft versions** — from 1.21 to 26.4.1, a separate jar for each
-- **8 languages** — English, Russian, Ukrainian, Polish, German, Spanish, French, Brazilian Portuguese
+* **Smart hit colors** the hitbox turns red only when your hit will actually land; out of reach and i-frame targets stay white
+* **Shield color** a blocking player keeps a fully visible light-orange hitbox
+* **Projectile tracking** ender pearls colored by owner (blue yours, red enemy), plain hitboxes for every other projectile
+* **Weapon filter** hitboxes only show while you hold a weapon or item you picked: swords, axes, mace, trident, spear, bow, golden apple and more
+* **Full customization** 4 clean tabs in Mod Menu, line width with distance switch, outlines, every color configurable, and a render distance limit for hitboxes
 
-Everything is configurable in Mod Menu: 4 clean tabs, no clutter.
+### Requirements
+To work properly, this mod requires:
 
-## Install
+- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Cloth Config](https://modrinth.com/mod/cloth-config)
+- [Mod Menu](https://modrinth.com/mod/modmenu) optional
+## Credits:
 
-1. Install [Fabric Loader](https://fabricmc.net/use/)
-2. Drop the jar for your Minecraft version into `mods` together with
-   [Fabric API](https://modrinth.com/mod/fabric-api) and
-   [Cloth Config](https://modrinth.com/mod/cloth-config)
-3. Open Mod Menu → Combat Hitboxes+ → Config
-
-## Credits
-
-- [sootysplash](https://github.com/sootysplash) — original Combat Hitboxes
-- Maintained by [TrueWulf](https://github.com/TrueWulf)
-
-License: [Apache-2.0](LICENSE)
+* Fork of the original [Combat Hitboxes](https://modrinth.com/mod/combat-hitboxes) mod by [sootysplash](https://modrinth.com/user/sootysplash)
