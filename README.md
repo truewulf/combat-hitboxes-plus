@@ -7,9 +7,6 @@
 A client-side Fabric mod: shield color, honest hit colors, projectile tracking
 with owner colors and a weapon filter — on top of the classic hitbox colors.
 
-[![Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/modrinth_46h.png)](https://modrinth.com/mod/combat-hitboxes-plus)
-[![Ko-fi](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/donate/kofi-plural_46h.png)](https://ko-fi.com/truewulf/goal?g=0)
-
 [GitHub](https://github.com/TrueWulf/combat-hitboxes-plus) · [Issues](https://github.com/TrueWulf/combat-hitboxes-plus/issues) · [Modrinth](https://modrinth.com/mod/combat-hitboxes-plus)
 
 </div>
